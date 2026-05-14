@@ -5,6 +5,9 @@ A modern, full-stack Task Management application built with **FastAPI** and **Re
 ---
 
 ## 🛠️ Tech Stack
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![React](https://img.shields.io/badge/React-0A0A0A?style=for-the-badge&logo=react&logoColor=00FFFF)](https://react.dev/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
 
 ### Backend
 - **Framework**: [FastAPI](https://fastapi.tiangolo.com/) - High-performance Python web framework.
